@@ -8,7 +8,7 @@ from datetime import datetime
 
 st.set_page_config(
     page_title="Career Connect AI",
-    page_icon="🎓",
+    page_icon="CareerConnect Growth Emblem.webp",
     layout="wide"
 )
 
@@ -111,7 +111,7 @@ if "email" not in st.session_state:
 # =====================================
 # 5. HEADER
 # =====================================
-
+st.image("CareerConnect Growth Emblem.webp", width=180)
 st.title("🎓 Career Connect AI")
 st.subheader("Your Career, Your Future!")
 
